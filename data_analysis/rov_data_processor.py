@@ -7,6 +7,7 @@ def process_temperature_data(data: pd.DataFrame) -> pd.DataFrame:
     Processes raw temperature data from ROV sensors.
     Assumes 'temperature' column exists and handles basic cleaning.
     """
+    # This is a new comment for the PR
     if 'temperature' not in data.columns:
         raise ValueError("DataFrame must contain a 'temperature' column.")
     
